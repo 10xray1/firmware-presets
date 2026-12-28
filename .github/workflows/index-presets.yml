@@ -1,0 +1,55 @@
+name: Index Presets
+
+on:
+  push:
+    branches:
+      - fleet-hover-presets
+    paths:
+      - "presets/**"
+      - "indexer/**"
+      - ".github/workflows/index-presets.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+        with:
+          ref: fleet-hover-presets
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies (if lockfile exists)
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          elif [ -f package.json ]; then
+            npm install
+          fi
+
+      - name: Validate and index presets
+        run: |
+          ls -la indexer
+          node indexer/check.js
+          node indexer/indexer.js
+
+      - name: Commit updated index artifacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No index changes to commit."
+          else
+            git commit -m "chore: rebuild presets index for fleet-hover-presets"
+            git push origin HEAD:fleet-hover-presets
+          fi

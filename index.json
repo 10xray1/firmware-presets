@@ -156,7 +156,7 @@
   "presets": [
     {
       "fullPath": "presets/fleet-hover-presets.txt",
-      "hash": "67f2324278646a7334441bae64521185f25ad0b639942d4192f99f36334b66a0",
+      "hash": "a9e0921e7022ac37454eb5dff45fd7985ea52adfe0ba262a9a0977f91596ea9d",
       "title": "Fleet Hover, Throttle Mid & Failsafe Override",
       "firmware_version": [
         "2025.12",

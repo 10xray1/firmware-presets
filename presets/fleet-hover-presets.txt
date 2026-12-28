@@ -10,47 +10,54 @@
 # autopilot/GPS Rescue hover (10 us steps), Stage 1 RX failsafe (25 us steps),
 # and master failsafe_throttle values.
 
-#$ OPTION_GROUP: Battery / Weight Tier
-    #$ OPTION: Air75 / Whoop Baseline (thr 29 / ap 1300 / rxfail 1300 / fs 1295)
-        rateprofile 0
-        set thr_mid = 29
-        set thr_hover = 29
-        rateprofile 1
-        set thr_mid = 29
-        set thr_hover = 29
-        rateprofile 2
-        set thr_mid = 29
-        set thr_hover = 29
-        rateprofile 0
-        set ap_hover_throttle = 1300
-        set failsafe_throttle = 1295
-        rxfail 3 s 1300
-    #$ OPTION: S30 Pro 3-Inch Baseline (thr 21 / ap 1210 / rxfail 1225 / fs 1213)
-        rateprofile 0
-        set thr_mid = 21
-        set thr_hover = 21
-        rateprofile 1
-        set thr_mid = 21
-        set thr_hover = 21
-        rateprofile 2
-        set thr_mid = 21
-        set thr_hover = 21
-        rateprofile 0
-        set ap_hover_throttle = 1210
-        set failsafe_throttle = 1213
-        rxfail 3 s 1225
-    #$ OPTION: 7-Inch / Caution Baseline (thr 27 / ap 1270 / rxfail 1275 / fs 1270-VERIFY)
-        rateprofile 0
-        set thr_mid = 27
-        set thr_hover = 27
-        rateprofile 1
-        set thr_mid = 27
-        set thr_hover = 27
-        rateprofile 2
-        set thr_mid = 27
-        set thr_hover = 27
-        rateprofile 0
-        set ap_hover_throttle = 1270
-        set failsafe_throttle = 1270
-        rxfail 3 s 1275
-#$ OPTION_GROUP_END
+#$ OPTION_GROUP BEGIN: Battery / Weight Tier
+
+    #$ OPTION BEGIN: Air75 / Whoop Baseline (thr 29 / ap 1300 / rxfail 1300 / fs 1295)
+        # rateprofile 0
+        # set thr_mid = 29
+        # set thr_hover = 29
+        # rateprofile 1
+        # set thr_mid = 29
+        # set thr_hover = 29
+        # rateprofile 2
+        # set thr_mid = 29
+        # set thr_hover = 29
+        # rateprofile 0
+        # set ap_hover_throttle = 1300
+        # set failsafe_throttle = 1295
+        # rxfail 3 s 1300
+    #$ OPTION END
+
+    #$ OPTION BEGIN: S30 Pro 3-Inch Baseline (thr 21 / ap 1210 / rxfail 1225 / fs 1213)
+        # rateprofile 0
+        # set thr_mid = 21
+        # set thr_hover = 21
+        # rateprofile 1
+        # set thr_mid = 21
+        # set thr_hover = 21
+        # rateprofile 2
+        # set thr_mid = 21
+        # set thr_hover = 21
+        # rateprofile 0
+        # set ap_hover_throttle = 1210
+        # set failsafe_throttle = 1213
+        # rxfail 3 s 1225
+    #$ OPTION END
+
+    #$ OPTION BEGIN: 7-Inch / Caution Baseline (thr 27 / ap 1270 / rxfail 1275 / fs 1270)
+        # rateprofile 0
+        # set thr_mid = 27
+        # set thr_hover = 27
+        # rateprofile 1
+        # set thr_mid = 27
+        # set thr_hover = 27
+        # rateprofile 2
+        # set thr_mid = 27
+        # set thr_hover = 27
+        # rateprofile 0
+        # set ap_hover_throttle = 1270
+        # set failsafe_throttle = 1270
+        # rxfail 3 s 1275
+    #$ OPTION END
+
+#$ OPTION_GROUP END

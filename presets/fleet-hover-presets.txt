@@ -12,7 +12,7 @@
 
 #$ OPTION_GROUP BEGIN: Battery / Weight Tier
 
-    #$ OPTION BEGIN: Air75 / Whoop Baseline (thr 29 / ap 1300 / rxfail 1300 / fs 1295)
+    #$ OPTION BEGIN (UNCHECKED): Air75 / Whoop Baseline (thr 29 / ap 1300 / rxfail 1300 / fs 1295)
         # rateprofile 0
         # set thr_mid = 29
         # set thr_hover = 29
@@ -28,7 +28,7 @@
         # rxfail 3 s 1300
     #$ OPTION END
 
-    #$ OPTION BEGIN: S30 Pro 3-Inch Baseline (thr 21 / ap 1210 / rxfail 1225 / fs 1213)
+    #$ OPTION BEGIN (UNCHECKED): S30 Pro 3-Inch Baseline (thr 21 / ap 1210 / rxfail 1225 / fs 1213)
         # rateprofile 0
         # set thr_mid = 21
         # set thr_hover = 21
@@ -44,7 +44,7 @@
         # rxfail 3 s 1225
     #$ OPTION END
 
-    #$ OPTION BEGIN: 7-Inch / Caution Baseline (thr 27 / ap 1270 / rxfail 1275 / fs 1270)
+    #$ OPTION BEGIN (UNCHECKED): 7-Inch / Caution Baseline (thr 27 / ap 1270 / rxfail 1275 / fs 1270)
         # rateprofile 0
         # set thr_mid = 27
         # set thr_hover = 27
